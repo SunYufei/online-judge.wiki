@@ -1,3 +1,3 @@
-## [算法笔记](algorithm.md)
+## [算法笔记](算法笔记)
 
-## [LeetCode 题集](LeetCode.md)
+## [LeetCode 题集](LeetCode)
