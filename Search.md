@@ -1,10 +1,3 @@
----
-title: LeetCode 搜索
-slug: leetcode-search
-date: 2020-04-10
-status: hidden
----
-
 ## [200. 岛屿数量](https://leetcode-cn.com/problems/number-of-islands/) - TOP 100
 
 - DFS

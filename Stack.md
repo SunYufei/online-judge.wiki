@@ -1,10 +1,3 @@
----
-title: LeetCode 栈与队列
-slug: leetcode-stack
-date: 2020-04-10
-status: hidden
----
-
 ## [20. 有效的括号](https://leetcode-cn.com/problems/valid-parentheses/) - TOP 100
 
 ```cpp

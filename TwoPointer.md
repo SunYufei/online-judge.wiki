@@ -1,10 +1,3 @@
----
-title: LeetCode 数组、双指针
-slug: leetcode-array
-date: 2020-04-10
-status: hidden
----
-
 ## [11. 盛水最多的容器](https://leetcode-cn.com/problems/container-with-most-water/) - TOP 100
 
 > 两边向中间收敛法

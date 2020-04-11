@@ -1,10 +1,3 @@
----
-title: LeetCode 链表
-slug: leetcode-linklist
-date: 2020-04-10
-status: hidden
----
-
 ## [2. 两数相加](https://leetcode-cn.com/problems/add-two-numbers/) - TOP 100
 
 ```cpp

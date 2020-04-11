@@ -1,10 +1,3 @@
----
-title: LeetCode 二分查找
-slug: leetcode-binsearch
-date: 2020-04-10
-status: hidden
----
-
 ## [33. 搜索旋转排序数组](https://leetcode-cn.com/problems/search-in-rotated-sorted-array/) - TOP 100
 
 - 二分找出旋转点 + 二分查找

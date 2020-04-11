@@ -1,10 +1,3 @@
----
-title: LeetCode 分治回溯
-slug: leetcode-backtrack
-date: 2020-04-10
-status: hidden
----
-
 ## [17. 电话号码的字母组合](https://leetcode-cn.com/problems/letter-combinations-of-a-phone-number/) - TOP 100 U
 
 ### [22. 括号生成](https://leetcode-cn.com/problems/generate-parentheses/) - TOP 100
